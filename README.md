@@ -1,6 +1,6 @@
 # coverage-check
 
-**Do your 95% intervals really contain the truth 95% of the time?**
+**Do the 95% intervals really contain the truth 95% of the time?**
 
 You can only find out when you know the true answer. So this tool simulates data with a known value, fits it many times, and counts how often the interval contains that value.
 
