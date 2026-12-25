@@ -32,9 +32,13 @@ coverage(simulate, fit, true_value)
 ## Limits
 
 - It tests the settings you choose. Good coverage for one true value does not guarantee it for others.
-- The result has its own error. Use `monte_carlo_error` to see how large it is.
+- The result has its own error. Use `monte_carlo_error` to see how large it is
 
 ## Planned
 
 - Q-learning on a two-armed bandit
 - Poisson GLM fitted with nemos
+
+## How it was built
+
+- With the assistance of Claude
