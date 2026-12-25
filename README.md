@@ -38,7 +38,3 @@ coverage(simulate, fit, true_value)
 
 - Q-learning on a two-armed bandit
 - Poisson GLM fitted with nemos
-
-## How this was built
-
-Built with help from Claude, which drafted the tests, README, setup and Wilson example. I reviewed and tested all of the code.
